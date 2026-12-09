@@ -37,4 +37,10 @@
 
 <h3>Where to find me</h3>
 <p>
-  <a href="https://github.com/najemh2006" target="_blank"><img alt="GitHub" src="
+  <a href="https://github.com/najemh2006" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/najemhaddadin/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
+
+<hr/>
+
+<p align="center"><i>"Simplicity is about subtracting the obvious and adding the meaningful."</i></p>
