@@ -1,6 +1,6 @@
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
 
-<p>Welcome to my page! <br/> I'm <b>Najem Haddadin</b>, Computer Engineering student & UX/UI enthusiast from <img src="https://cdn-icons-png.flaticon.com/512/197/197595.png" width="14"/> <b>Jordan</b>.</p>
+<p>Welcome to my page! <br/> I'm <b>Najem Haddadin</b>, Computer Engineering student from <img src="https://cdn-icons-png.flaticon.com/512/197/197595.png" width="14"/> <b>Jordan</b>.</p>
 
 <h3>Things I code & design with</h3>
 <p>
